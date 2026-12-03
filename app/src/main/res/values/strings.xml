@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edge</string>
+    <string name="service_name">Edge</string>
+    <string name="service_desc">画面の端を長押ししてから滑らせるとカーソルが出て、指を離した位置をタップします。横に滑らせるとドック、縦に滑らせると音量を変えられます。このサービスは画面の内容を読み取りません。タップやジェスチャーを送るためだけに使います。</string>
+</resources>
